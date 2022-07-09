@@ -1,1 +1,1 @@
-Welcome to the Gender Classification in Academic Papers wiki!
+Scientific research activities, in general, have been affected due to the COVID-19 pandemic and the need for distancing. The pandemic may have impacted scientific research due to factors such as access to equipment, sociocultural issues, and economic issues. 
